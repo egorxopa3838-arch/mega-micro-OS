@@ -1,0 +1,1 @@
+#this is a mini Operating System (OS) that cannot use your device unless you enter a bad command in cmd (command)
