@@ -1,4 +1,3 @@
-Я приехал
 import platform
 import os, random, sys, time
 os.system('clear')
